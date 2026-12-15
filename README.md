@@ -1,6 +1,6 @@
 # 2D VTuber 12-Layer PSD Spec & OBS Stage Kit
 
-> **Launch Web Tool (No Install · Free Interactive Demos):** **[https://2dvtubermaker.com](https://2dvtubermaker.com)** — Turn 1 anime illustration or portrait into a 10–12 layer, occlusion-filled 120fps 2D VTuber model with local mic lip-sync, webcam face tracking, OBS green screen, offline `.HTML`, and layered `.PSD` export.
+> **Launch Web Tool (No Install · Free Interactive Demos):** **[https://2dvtubermaker.com/?utm_source=github.com](https://2dvtubermaker.com/?utm_source=github.com)** — Turn 1 anime illustration or portrait into a 10–12 layer, occlusion-filled 120fps 2D VTuber model with local mic lip-sync, webcam face tracking, OBS green screen, offline `.HTML`, and layered `.PSD` export.
 
 This open specification documents the **10–12 layer Z-order anatomy**, **occlusion inpainting checklist**, and **macOS/Windows OBS Studio chroma-key setup** used by modern browser-based 2D VTuber model makers and Live2D Cubism / Photoshop pipelines.
 
@@ -15,8 +15,8 @@ Most creators trying to go from **1 static character image → working 2D VTuber
 
 If you want to skip manual cutting and rigging altogether, try the browser studio directly (2 free interactive demos, no sign-in required):
 
-👉 **Launch VtuSnap 2D VTuber Model Maker:** [https://2dvtubermaker.com](https://2dvtubermaker.com)  
-👉 **Looking for the Nano Banana 3 Live2D workflow online?** [https://2dvtubermaker.com/nano-banana-3-live2d](https://2dvtubermaker.com/nano-banana-3-live2d)
+👉 **Launch VtuSnap 2D VTuber Model Maker:** [https://2dvtubermaker.com/?utm_source=github.com](https://2dvtubermaker.com/?utm_source=github.com)  
+👉 **Looking for the Nano Banana 3 Live2D workflow online?** [https://2dvtubermaker.com/nano-banana-3-live2d?utm_source=github.com](https://2dvtubermaker.com/nano-banana-3-live2d?utm_source=github.com)
 
 ---
 
@@ -67,7 +67,7 @@ When capturing a browser VTuber stage in OBS Studio:
 
 - **100% Local Tracking:** Web Audio microphone lip-sync and MediaPipe webcam face tracking can run completely inside the desktop browser with zero audio/video uploaded to remote servers.
 - **Deliverables:** Interactive 2.5D WebGL avatars, standalone offline `.HTML` viewers (`0.3–0.6 MB`), aligned transparent PNG `.ZIP` bundles, and standard layered `.PSD` artwork for Photoshop / Live2D Cubism.
-- **Trademark Notice:** This specification and [VtuSnap](https://2dvtubermaker.com) are independent community/web resources and are **not affiliated with or endorsed by Live2D Inc.** Neither exports proprietary `.moc3` runtime files; use the standard layered `.PSD` if you need to finish a commercial `.moc3` rig inside Live2D Cubism.
+- **Trademark Notice:** This specification and [VtuSnap](https://2dvtubermaker.com/?utm_source=github.com) are independent community/web resources and are **not affiliated with or endorsed by Live2D Inc.** Neither exports proprietary `.moc3` runtime files; use the standard layered `.PSD` if you need to finish a commercial `.moc3` rig inside Live2D Cubism.
 
 ---
 
